@@ -1,62 +1,234 @@
-/* The long bio: a reading page. Same fonts as the rest of the site. */
+/* The long bio as an editorial feature. Same fonts as the rest of the site. */
 .page {
-  padding-top: clamp(8rem, 14vw, 11rem);
+  padding-bottom: clamp(4rem, 9vw, 8rem);
 }
 
-.head {
+/* ── opening ───────────────────────── */
+.hero {
   display: grid;
-  grid-template-columns: minmax(0, 1fr) minmax(0, 22rem);
-  gap: clamp(2rem, 5vw, 5rem);
-  align-items: end;
+  grid-template-columns: minmax(0, 1.1fr) minmax(0, 0.9fr);
+  min-height: min(100svh, 62rem);
+}
+
+.heroText {
+  display: grid;
+  align-content: end;
+  gap: 1rem;
+  padding: clamp(8rem, 14vw, 11rem) var(--gutter) clamp(2.5rem, 6vw, 5rem);
+}
+
+.title {
+  font-size: clamp(3.4rem, 9vw, 8.5rem);
+  max-width: 9ch;
 }
 
 .school {
-  margin-top: 1.25rem;
-  max-width: 52ch;
+  max-width: 50ch;
   color: var(--ink-muted);
+}
+
+/* starts under the site header, so the menu stays readable on the cream */
+.heroPhoto {
+  position: relative;
+  min-height: 24rem;
+  margin-top: 74px;
+}
+
+.heroPhoto img {
+  object-fit: cover;
+  object-position: 50% 30%;
+}
+
+/* ── lead ──────────────────────────── */
+.lead {
+  max-width: calc(46rem + 2 * var(--gutter));
+  margin-top: clamp(3rem, 8vw, 6rem);
+}
+
+.lead p {
+  margin-top: 1.2rem;
+  line-height: 1.65;
+}
+
+.lead .first {
+  margin-top: 0;
+  font-size: clamp(1.25rem, 2.2vw, 1.6rem);
+  line-height: 1.45;
+}
+
+/* ── chapter index ─────────────────── */
+.index {
+  margin-top: clamp(3rem, 7vw, 5rem);
+}
+
+.index ol {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  column-gap: 1.5rem;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  border-top: 1.5px solid var(--ink);
+}
+
+.index li {
+  border-bottom: 1px solid var(--rule);
+}
+
+.index a {
+  display: flex;
+  gap: 0.75rem;
+  align-items: baseline;
+  min-height: 52px;
+  padding: 0.9rem 1rem 0.9rem 0;
+  text-decoration: none;
+  font-weight: 700;
+}
+
+.index a span {
+  color: var(--elvis-red);
+}
+
+.index a:hover {
+  color: var(--ink-muted);
+}
+
+/* ── chapters ──────────────────────── */
+.chapter {
+  display: grid;
+  grid-template-columns: minmax(0, 0.8fr) minmax(0, 1.2fr);
+  gap: clamp(2rem, 6vw, 6rem);
+  margin-top: clamp(4rem, 10vw, 8rem);
+  scroll-margin-top: 6rem;
+}
+
+.flip {
+  grid-template-columns: minmax(0, 1.2fr) minmax(0, 0.8fr);
+}
+
+.flip .side {
+  order: 2;
+}
+
+.side {
+  align-self: start;
+  position: sticky;
+  top: 6rem;
+}
+
+.num {
+  font-family: var(--sans);
+  font-weight: 800;
+  font-stretch: 70%;
+  font-size: clamp(4rem, 9vw, 7.5rem);
+  line-height: 0.85;
+  color: var(--elvis-red);
+}
+
+.h2 {
+  margin-top: 0.75rem;
+  font-size: clamp(1.8rem, 3.6vw, 3rem);
+  max-width: 14ch;
 }
 
 .photo {
   display: block;
   width: 100%;
   height: auto;
-  aspect-ratio: 3 / 4;
+  margin-top: 1.5rem;
+  aspect-ratio: 4 / 5;
   object-fit: cover;
 }
 
-.text {
-  max-width: calc(40rem + 2 * var(--gutter));
-  margin-top: clamp(3rem, 7vw, 5rem);
+.body p {
+  margin-top: 1.15rem;
+  line-height: 1.7;
+  max-width: 62ch;
 }
 
-.text p {
-  margin-top: 1.1rem;
-  line-height: 1.65;
-}
-
-.text .first {
+.body p:first-child {
   margin-top: 0;
-  font-size: 1.2em;
 }
 
-.h2 {
-  margin-top: clamp(2.5rem, 6vw, 4rem);
-  font-size: clamp(1.6rem, 3.5vw, 2.4rem);
+/* ── pull quotes ───────────────────── */
+.quote {
+  margin: clamp(4rem, 10vw, 8rem) auto 0;
+  text-align: center;
+}
+
+.quote p {
+  max-width: 24ch;
+  margin-inline: auto;
+  font-family: var(--sans);
+  font-weight: 800;
+  font-stretch: 70%;
+  font-size: clamp(2rem, 4.6vw, 4rem);
+  line-height: 0.98;
+  text-transform: uppercase;
+  text-wrap: balance;
+}
+
+/* ── closing ───────────────────────── */
+.end {
+  margin-top: clamp(5rem, 12vw, 10rem);
+  padding-top: clamp(2.5rem, 6vw, 4rem);
+  border-top: 1.5px solid var(--ink);
+}
+
+.closing {
+  max-width: 20ch;
+  font-family: var(--sans);
+  font-weight: 800;
+  font-stretch: 70%;
+  font-size: clamp(2.4rem, 6vw, 5.5rem);
+  line-height: 0.95;
+  text-transform: uppercase;
+  text-wrap: balance;
+}
+
+.sign {
+  margin-top: 1.25rem;
+  color: var(--ink-muted);
 }
 
 .actions {
   display: flex;
   flex-wrap: wrap;
   gap: 0.75rem;
-  margin-top: 3rem;
+  margin-top: 2.5rem;
 }
 
 @media (max-width: 900px) {
-  .head {
+  .hero {
     grid-template-columns: minmax(0, 1fr);
   }
 
+  .heroPhoto {
+    min-height: 70svh;
+  }
+
+  .chapter,
+  .flip {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .index ol {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .heroPhoto {
+    margin-top: 0;
+  }
+
+  .side {
+    position: static;
+  }
+
+  .flip .side {
+    order: 0;
+  }
+
   .photo {
-    max-width: 22rem;
+    max-width: 26rem;
   }
 }
