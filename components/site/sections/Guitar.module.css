@@ -27,6 +27,12 @@
 
 .body {
   margin-inline: auto;
+  display: grid;
+  gap: 0.9em;
+}
+
+.body p {
+  margin: 0;
 }
 
 /* a quiet footnote, not a headline */
@@ -34,6 +40,10 @@
   margin-top: 1.25rem;
   color: var(--ink-muted);
   max-width: 46ch;
+}
+
+.mention {
+  margin-top: 0.5rem;
 }
 
 .more {

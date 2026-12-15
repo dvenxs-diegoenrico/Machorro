@@ -6,7 +6,7 @@ export type Bio = { title: string; lead: string[]; sections: { heading: string; 
 const es: Bio = {
   title: "Músico, antes que nada.",
   lead: [
-    "Soy Daniel Machorro, aunque muchos me conocen como Chorro. Nací en Tuxtla Gutiérrez, Chiapas, México. Soy guitarrista, productor musical, ingeniero de audio, compositor y director musical. Aunque, antes que cualquiera de esas cosas, me considero un músico y un eterno estudiante de la música.",
+    "Soy Daniel Machorro, aunque muchos me conocen como Chorro. Nací en Tuxtla Gutiérrez, Chiapas, México. Soy guitarrista, productor musical, ingeniero de sonido, compositor y director musical. Aunque, antes que cualquiera de esas cosas, me considero un músico y un eterno estudiante de la música.",
     "La guitarra fue mi primer gran amor. Es el instrumento con el que aprendí a expresarme musicalmente y el que, hasta el día de hoy, sigue siendo una extensión de mi personalidad. Sin embargo, nunca me conformé con entender únicamente lo que sucedía en las seis cuerdas. Siempre quise saber qué estaba haciendo el bajista, por qué sonaba así la batería, de dónde venían esos sintetizadores y qué había detrás de los sonidos que escuchaba en mis discos favoritos.",
     "Con el tiempo entendí que mi curiosidad iba mucho más allá de tocar un instrumento.",
   ],
@@ -24,7 +24,7 @@ const es: Bio = {
       heading: "Mi vida entre el estudio y el escenario",
       paragraphs: [
         "He tenido la fortuna de construir una carrera que me permite moverme constantemente entre diferentes disciplinas musicales.",
-        "Hasta ahora, he participado en más de 60 créditos discográficos, trabajando con artistas de distintas partes del mundo como guitarrista, tecladista, bajista, compositor, arreglista, productor e ingeniero de audio.",
+        "Hasta ahora, he participado en más de 60 créditos discográficos, trabajando con artistas de distintas partes del mundo como guitarrista, tecladista, bajista, compositor, arreglista, productor e ingeniero de sonido.",
         "He colaborado con artistas como TEO, MonchoBerry, Mattias Herreman, Nicole Zignago, Fabián Zignago, Better Strangers, Anna Sofia, SOLO LO y otros proyectos que, de una u otra manera, han contribuido a mi crecimiento como músico.",
         "Mi trabajo me ha llevado a escenarios como Lollapalooza en Chicago, el Kaseya Center en Miami, festivales, programas de televisión y conciertos en distintos países. También me ha permitido trabajar en estudios de grabación y desarrollar proyectos musicales en México, Estados Unidos, Perú, Colombia y Costa Rica.",
         "Una parte de mi trabajo que disfruto muchísimo es la dirección musical. Me encanta el proceso de tomar una producción de estudio, desarmarla, entenderla y encontrar la manera de llevarla al escenario. Trabajar en los arreglos, las transiciones, los sonidos, la dinámica de una banda y todos esos pequeños detalles que hacen que un concierto tenga identidad propia.",
@@ -80,7 +80,7 @@ const es: Bio = {
 const en: Bio = {
   title: "A musician, first of all.",
   lead: [
-    "I’m Daniel Machorro, though a lot of people know me as Chorro. I was born in Tuxtla Gutiérrez, Chiapas, Mexico. I’m a guitarist, music producer, audio engineer, composer and musical director. But before any of that, I think of myself as a musician and a lifelong student of music.",
+    "I’m Daniel Machorro, though a lot of people know me as Chorro. I was born in Tuxtla Gutiérrez, Chiapas, Mexico. I’m a guitarist, music producer, sound engineer, composer and musical director. But before any of that, I think of myself as a musician and a lifelong student of music.",
     "The guitar was my first great love. It’s the instrument I learned to express myself with, and to this day it’s still an extension of who I am. Still, I was never satisfied understanding only what happened on six strings. I always wanted to know what the bass player was doing, why the drums sounded the way they did, where those synths came from and what was behind the sounds on my favourite records.",
     "Over time I understood that my curiosity went far beyond playing one instrument.",
   ],
@@ -98,7 +98,7 @@ const en: Bio = {
       heading: "Between the studio and the stage",
       paragraphs: [
         "I’ve been lucky to build a career that lets me move constantly between different musical disciplines.",
-        "So far I’ve taken part in more than 60 record credits, working with artists from different parts of the world as a guitarist, keyboardist, bassist, composer, arranger, producer and audio engineer.",
+        "So far I’ve taken part in more than 60 record credits, working with artists from different parts of the world as a guitarist, keyboardist, bassist, composer, arranger, producer and sound engineer.",
         "I’ve worked with artists like TEO, MonchoBerry, Mattias Herreman, Nicole Zignago, Fabián Zignago, Better Strangers, Anna Sofia, SOLO LO and other projects that, one way or another, have helped me grow as a musician.",
         "My work has taken me to stages like Lollapalooza in Chicago, the Kaseya Center in Miami, festivals, TV shows and concerts in different countries. It has also let me work in recording studios and develop music projects in Mexico, the United States, Peru, Colombia and Costa Rica.",
         "One part of my work I really love is musical direction. I love taking a studio production, pulling it apart, understanding it and finding the way to bring it to the stage: working on the arrangements, the transitions, the sounds, the dynamics of a band and all those small details that give a show its own identity.",
