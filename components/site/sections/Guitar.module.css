@@ -1,45 +1,32 @@
+/* Text in the centre, a column of photos on each side. */
 .grid {
   display: grid;
-  grid-template-columns: minmax(0, 5fr) minmax(0, 7fr);
-  gap: clamp(2rem, 5vw, 5rem);
+  grid-template-columns: minmax(0, 1fr) minmax(0, 36rem) minmax(0, 1fr);
+  gap: clamp(1.5rem, 4vw, 4rem);
   align-items: center;
+}
+
+.text {
+  display: grid;
+  justify-items: center;
+  text-align: center;
+}
+
+.label {
+  justify-content: center;
+}
+
+.headline {
+  max-width: 18ch;
+  margin-inline: auto;
 }
 
 .rest {
   color: var(--ink-muted);
 }
 
-/* bleeds off the right edge: the row is wider than its column and the section clips it */
-.row {
-  display: flex;
-  gap: 10px;
-  list-style: none;
-  margin: 0;
-  padding: 0;
-  width: max-content;
-}
-
-.row li {
-  overflow: hidden;
-}
-
-.row img {
-  height: clamp(240px, 27vw, 378px);
-  width: auto;
-  max-width: none;
-  transition: transform 0.8s var(--ease-out), filter 0.4s;
-  filter: saturate(0.85);
-}
-
-.row li:hover img {
-  transform: scale(1.05);
-  filter: saturate(1);
-}
-
-@media (max-width: 900px) {
-  .grid {
-    grid-template-columns: minmax(0, 1fr);
-  }
+.body {
+  margin-inline: auto;
 }
 
 /* a quiet footnote, not a headline */
@@ -47,4 +34,79 @@
   margin-top: 1.25rem;
   color: var(--ink-muted);
   max-width: 46ch;
+}
+
+.more {
+  margin-top: 1.75rem;
+}
+
+/* the two photo columns, staggered so the composition breathes */
+.side {
+  display: grid;
+  gap: 10px;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.side li {
+  overflow: hidden;
+}
+
+.side img {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 3 / 4;
+  object-fit: cover;
+  transition: transform 0.8s var(--ease-out), filter 0.4s;
+  filter: saturate(0.85);
+}
+
+.side li:hover img {
+  transform: scale(1.05);
+  filter: saturate(1);
+}
+
+.left {
+  margin-top: -3rem;
+}
+
+.right {
+  margin-top: 5rem;
+}
+
+.left li:nth-child(2),
+.right li:nth-child(2) {
+  width: 82%;
+}
+
+.left li:nth-child(2) {
+  justify-self: end;
+}
+
+/* phones and small tablets: photos above and below the text, three across */
+@media (max-width: 900px) {
+  .grid {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 2rem;
+  }
+
+  .side {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    margin-top: 0;
+  }
+
+  .left li:nth-child(2),
+  .right li:nth-child(2) {
+    width: auto;
+  }
+
+  .left li:nth-child(2) {
+    translate: 0 1.25rem;
+  }
+
+  .right li:nth-child(2) {
+    translate: 0 -1.25rem;
+  }
 }

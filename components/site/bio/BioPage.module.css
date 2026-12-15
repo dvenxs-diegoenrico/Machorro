@@ -1,0 +1,62 @@
+/* The long bio: a reading page. Same fonts as the rest of the site. */
+.page {
+  padding-top: clamp(8rem, 14vw, 11rem);
+}
+
+.head {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 22rem);
+  gap: clamp(2rem, 5vw, 5rem);
+  align-items: end;
+}
+
+.school {
+  margin-top: 1.25rem;
+  max-width: 52ch;
+  color: var(--ink-muted);
+}
+
+.photo {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 3 / 4;
+  object-fit: cover;
+}
+
+.text {
+  max-width: calc(40rem + 2 * var(--gutter));
+  margin-top: clamp(3rem, 7vw, 5rem);
+}
+
+.text p {
+  margin-top: 1.1rem;
+  line-height: 1.65;
+}
+
+.text .first {
+  margin-top: 0;
+  font-size: 1.2em;
+}
+
+.h2 {
+  margin-top: clamp(2.5rem, 6vw, 4rem);
+  font-size: clamp(1.6rem, 3.5vw, 2.4rem);
+}
+
+.actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+  margin-top: 3rem;
+}
+
+@media (max-width: 900px) {
+  .head {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .photo {
+    max-width: 22rem;
+  }
+}

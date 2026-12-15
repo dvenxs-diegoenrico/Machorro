@@ -32,7 +32,7 @@ export default async function Home({ params }: PageProps<"/[locale]">) {
     <>
       <Hero t={t} />
       <Ticker locale={locale} t={t} />
-      <Guitar t={t} />
+      <Guitar t={t} locale={locale} />
       <Rule hint />
       <Ledger t={t} locale={locale} />
       <Panas locale={locale} t={t} />

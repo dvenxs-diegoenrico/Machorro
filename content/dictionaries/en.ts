@@ -63,10 +63,18 @@ export const en = {
   },
   guitar: {
     label: "the guitar",
-    headlineLead: "Guitar first.",
-    headlineRest: "Then whatever the song is missing.",
-    body: "I play for the song. Some days that’s one clean take on a Strat. Some days it’s bass, keys and a shaker at two in the morning. The plan is always the same: good people, good sounds, and a take that makes you nod your head.",
-    school: "Berklee grad · jazz guitar performance · music production & engineering",
+    headlineLead: "Musician by instinct.",
+    headlineRest: "Producer by curiosity. Engineer by an obsession with perfection.",
+    body: "I’m Daniel Machorro, Chorro, from Tuxtla Gutiérrez, Chiapas, Mexico. Guitarist, producer, audio engineer, composer and musical director. 60+ credits with artists from Mexico, the US, Peru, Colombia and Costa Rica, moving between the studio and stages like Lollapalooza Chicago and Miami’s Kaseya Center.",
+    school: "Berklee College of Music, 2025 · double major: jazz guitar performance · music production & audio engineering",
+    more: "Read the full bio",
+  },
+  bio: {
+    label: "bio",
+    pageTitle: "Bio · Daniel “Chorro” Machorro",
+    pageDescription: "The story of Daniel “Chorro” Machorro: guitarist, producer, audio engineer and musical director from Chiapas, Mexico.",
+    back: "Back to home",
+    book: "Let’s talk about your song",
   },
   ledger: {
     label: "credits",

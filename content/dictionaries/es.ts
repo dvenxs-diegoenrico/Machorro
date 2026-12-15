@@ -65,10 +65,18 @@ export const es: Dictionary = {
   },
   guitar: {
     label: "la guitarra",
-    headlineLead: "Primero la guitarra.",
-    headlineRest: "Luego lo que le falte a la canción.",
-    body: "Toco para la canción. Hay días que es una toma limpia con la Strat. Otros es bajo, teclas y un shaker a las dos de la mañana. El plan siempre es el mismo: buena gente, buenos sonidos y una toma que te haga mover la cabeza.",
-    school: "Egresado de Berklee · interpretación de guitarra jazz · producción musical e ingeniería",
+    headlineLead: "Músico por instinto.",
+    headlineRest: "Productor por inquietud. Ingeniero por obsesión a la perfección.",
+    body: "Soy Daniel Machorro, Chorro, de Tuxtla Gutiérrez, Chiapas. Guitarrista, productor, ingeniero de audio, compositor y director musical. Llevo más de 60 créditos con artistas de México, Estados Unidos, Perú, Colombia y Costa Rica, y me muevo entre el estudio y escenarios como Lollapalooza Chicago y el Kaseya Center de Miami.",
+    school: "Berklee College of Music, 2025 · doble licenciatura: interpretación de guitarra jazz · producción musical e ingeniería de audio",
+    more: "Leer la biografía completa",
+  },
+  bio: {
+    label: "biografía",
+    pageTitle: "Biografía · Daniel “Chorro” Machorro",
+    pageDescription: "La historia de Daniel “Chorro” Machorro: guitarrista, productor, ingeniero de audio y director musical de Chiapas, México.",
+    back: "Volver al inicio",
+    book: "Platiquemos de tu canción",
   },
   ledger: {
     label: "créditos",
