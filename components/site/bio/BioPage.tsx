@@ -31,9 +31,10 @@ export function BioPage({ locale, t }: { locale: Locale; t: Dictionary }) {
           <p className={`caps ${shared.label}`}>{t.bio.label}</p>
           <h1 className={styles.title}>{b.title}</h1>
           <p className={`mono ${styles.school}`}>{t.guitar.school}</p>
+          <p className={`mono ${styles.school}`}>{t.guitar.mentions}</p>
         </div>
         <div className={styles.heroPhoto}>
-          <Image src="/assets/live/live-02.jpg" alt={t.alt.live02} fill sizes="(max-width: 900px) 100vw, 45vw" priority />
+          <Image src="/assets/destacadas/cielo-strat.jpg" alt={t.alt.skyStrat} fill sizes="(max-width: 900px) 100vw, 45vw" priority />
         </div>
       </header>
 

@@ -1,0 +1,32 @@
+/* Press quotes, side by side on wide screens, stacked on phones. */
+.list {
+  list-style: none;
+  margin: 1.5rem 0 0;
+  padding: 0;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 22rem), 1fr));
+  gap: clamp(1.5rem, 4vw, 3.5rem);
+}
+
+.item {
+  border-top: 1px solid currentColor;
+  padding-top: 1.25rem;
+}
+
+.quote {
+  margin: 0;
+  font-size: clamp(1.5rem, 3.2vw, 2.4rem);
+  line-height: 1.15;
+  text-wrap: balance;
+}
+
+.source {
+  margin-top: 1rem;
+  color: var(--ink-muted);
+}
+
+.link {
+  white-space: nowrap;
+  text-decoration: underline;
+  text-underline-offset: 0.2em;
+}

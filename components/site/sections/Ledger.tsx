@@ -110,7 +110,7 @@ export function Ledger({ t, locale, variant = "preview" }: { t: Dictionary; loca
                   <td className={styles.artist}>{row.artist}</td>
                   <td className={styles.title}>{row.title}</td>
                   <td className={`mono ${styles.roles}`}>
-                    {row.roles.map((r) => (l.chips as Record<string, string>)[r] ?? r).join(" · ")}
+                    {row.roles.length > 0 ? row.roles.map((r) => (l.chips as Record<string, string>)[r] ?? r).join(" · ") : l.rolePending}
                   </td>
                   {hasLinks && (
                     <td className={`mono ${styles.listen}`}>

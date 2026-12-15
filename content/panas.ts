@@ -153,18 +153,6 @@ export const panas: Pana[] = [
     media: null,
   },
   {
-    slug: "julien-raffaelli",
-    name: "Julien Raffaelli",
-    role: { en: "production", es: "producción" },
-    years: "2025",
-    photos: [
-      { src: "/assets/panas/julien-raffaelli/01.jpg", width: 1200, height: 856, alt: { en: "Tracking an acoustic guitar for Julien Raffaelli in a wood-panelled room", es: "Grabando guitarra acústica para Julien Raffaelli en un cuarto de madera" } },
-      { src: "/assets/panas/julien-raffaelli/02.jpg", width: 695, height: 1200, alt: { en: "Producing at the console for Julien Raffaelli", es: "Produciendo en la consola para Julien Raffaelli" } },
-    ],
-    story: { en: ["Producing for Julien Raffaelli, April 2025."], es: ["Produciendo para Julien Raffaelli, abril de 2025."] },
-    media: null,
-  },
-  {
     slug: "street-racer",
     name: "Street Racer",
     role: { en: "live guitar", es: "guitarra en vivo" },

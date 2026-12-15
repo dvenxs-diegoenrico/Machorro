@@ -5,20 +5,9 @@
     "artist": "Matías Gruener",
     "title": "Mi Mejor Arma",
     "roles": [
-      "eng"
+      "gtr"
     ],
     "art": "/assets/credits/mi-mejor-arma.jpg",
-    "listen": null
-  },
-  {
-    "cat": "chr-002",
-    "year": "2026",
-    "artist": "Matías Gruener",
-    "title": "Funk Love",
-    "roles": [
-      "eng"
-    ],
-    "art": "/assets/credits/funk-love.jpg",
     "listen": null
   },
   {
@@ -31,6 +20,50 @@
       "prod"
     ],
     "art": null,
+    "listen": null
+  },
+  {
+    "cat": "chr-025",
+    "year": "",
+    "artist": "Tufic, Dstance",
+    "title": "Como Si Fuera La Primera Vez",
+    "roles": [
+      "multi"
+    ],
+    "art": "/assets/credits/como-si-fuera.jpg",
+    "listen": null
+  },
+  {
+    "cat": "chr-044",
+    "year": "",
+    "artist": "Moncho Berry",
+    "title": "Solito",
+    "roles": [
+      "multi"
+    ],
+    "art": "/assets/credits/solito.jpg",
+    "listen": null
+  },
+  {
+    "cat": "chr-029",
+    "year": "",
+    "artist": "SOLO LO",
+    "title": "medicine",
+    "roles": [
+      "multi"
+    ],
+    "art": "/assets/credits/medicine.jpg",
+    "listen": null
+  },
+  {
+    "cat": "chr-002",
+    "year": "2026",
+    "artist": "Matías Gruener",
+    "title": "Funk Love",
+    "roles": [
+      "gtr"
+    ],
+    "art": "/assets/credits/funk-love.jpg",
     "listen": null
   },
   {
@@ -50,7 +83,7 @@
     "artist": "Matías Gruener",
     "title": "Hogar Emocional",
     "roles": [
-      "eng"
+      "gtr"
     ],
     "art": "/assets/credits/hogar-emocional.jpg",
     "listen": null
@@ -61,7 +94,7 @@
     "artist": "Matías Gruener",
     "title": "Que Se Sienta",
     "roles": [
-      "eng"
+      "gtr"
     ],
     "art": "/assets/credits/que-se-sienta.jpg",
     "listen": null
@@ -271,17 +304,6 @@
     "listen": null
   },
   {
-    "cat": "chr-025",
-    "year": "",
-    "artist": "Tufic, Dstance",
-    "title": "Como Si Fuera La Primera Vez",
-    "roles": [
-      "multi"
-    ],
-    "art": "/assets/credits/como-si-fuera.jpg",
-    "listen": null
-  },
-  {
     "cat": "chr-026",
     "year": "",
     "artist": "Felicity Paige",
@@ -312,17 +334,6 @@
       "multi"
     ],
     "art": "/assets/credits/the-list.jpg",
-    "listen": null
-  },
-  {
-    "cat": "chr-029",
-    "year": "",
-    "artist": "SOLO LO",
-    "title": "medicine",
-    "roles": [
-      "multi"
-    ],
-    "art": "/assets/credits/medicine.jpg",
     "listen": null
   },
   {
@@ -430,7 +441,7 @@
     "artist": "Matías Gruener",
     "title": "Llévame",
     "roles": [
-      "multi"
+      "gtr"
     ],
     "art": "/assets/credits/llevame.jpg",
     "listen": null
@@ -441,7 +452,7 @@
     "artist": "Matías Gruener",
     "title": "Pa Mis Homies",
     "roles": [
-      "multi"
+      "gtr"
     ],
     "art": "/assets/credits/pa-mis-homies.jpg",
     "listen": null
@@ -477,17 +488,6 @@
       "multi"
     ],
     "art": "/assets/credits/contravia.jpg",
-    "listen": null
-  },
-  {
-    "cat": "chr-044",
-    "year": "",
-    "artist": "Moncho Berry",
-    "title": "Solito",
-    "roles": [
-      "multi"
-    ],
-    "art": "/assets/credits/solito.jpg",
     "listen": null
   },
   {
@@ -532,6 +532,51 @@
       "multi"
     ],
     "art": "/assets/credits/up-again.jpg",
+    "listen": null
+  },
+  {
+    "cat": "chr-049",
+    "year": "",
+    "artist": "DANVA",
+    "title": "Magia",
+    "roles": [],
+    "art": null,
+    "listen": null
+  },
+  {
+    "cat": "chr-050",
+    "year": "",
+    "artist": "Moncho Berry",
+    "title": "Antes de Partir",
+    "roles": [],
+    "art": null,
+    "listen": null
+  },
+  {
+    "cat": "chr-051",
+    "year": "",
+    "artist": "Muisli, Emi Cano",
+    "title": "Días no tan malos",
+    "roles": [],
+    "art": null,
+    "listen": null
+  },
+  {
+    "cat": "chr-052",
+    "year": "",
+    "artist": "Fabián Zignago",
+    "title": "Diecinueve (en el campo)",
+    "roles": [],
+    "art": null,
+    "listen": null
+  },
+  {
+    "cat": "chr-053",
+    "year": "",
+    "artist": "Tiare",
+    "title": "Ajedrez",
+    "roles": [],
+    "art": null,
     "listen": null
   }
 ]

@@ -54,6 +54,13 @@ export function Cave({ locale, t }: { locale: Locale; t: Dictionary }) {
               <Image src="/assets/cover-elvis.jpg" alt={t.alt.cover} width={1014} height={1089} sizes="(max-width: 900px) 60vw, 22vw" />
             </div>
             <p>{t.cave.body}</p>
+            <p className={styles.partner}>
+              {t.cave.partner.lead}{" "}
+              <a href="https://eltotoral.com" rel="noopener">
+                {t.cave.partner.name}
+              </a>{" "}
+              {t.cave.partner.place}
+            </p>
             <a className="btn btn-red" href={`/${locale}#book`}>
               {t.cave.cta} <Icon name="arrow-right" />
             </a>
